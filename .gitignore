@@ -1,0 +1,35 @@
+# macOS와 편집기
+.DS_Store
+._*
+.idea/
+.vscode/
+*.xcuserstate
+xcuserdata/
+
+# 로컬 빌드와 배포본
+.build/
+.swiftpm/
+DerivedData/
+build/
+*.app/
+*.dSYM/
+*.zip
+*.dmg
+*.pkg
+
+# 로컬 설정, 인증 정보, 대화 및 사용량 기록
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.p8
+.codex/
+.claude/
+.opencode/
+*.jsonl
+*.jsonl.zst
+*.sqlite*
+*.db
+*.db-*
+*.log
